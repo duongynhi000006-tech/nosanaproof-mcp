@@ -1,0 +1,218 @@
+%PDF-1.4
+%%%%%
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Length 10423 >>
+stream
+0.039 0.114 0.086 rg
+0 706 612 86 re f
+0.063 0.827 0.490 rg
+0 702 612 4 re f
+0.280 0.945 0.650 rg
+BT /F2 8.2 Tf 1 0 0 1 34 773 Tm (NOSANA GRANTS PROGRAM  |  DEVELOPER TOOLING & AI INFRASTRUCTURE  |  MIT OPEN SOURCE) Tj ET
+1.000 1.000 1.000 rg
+BT /F2 13.6 Tf 1 0 0 1 34 751 Tm (NosanaProof-MCP v1.0.0 -- GPU Workload, Solana & NNP-0001 Verifier) Tj ET
+0.810 0.940 0.880 rg
+BT /F1 8 Tf 1 0 0 1 34 734 Tm (Job Def v0.1 Sandbox  |  6 Official Solana Program Pins  |  NNP-0001 Safe Unwind & Pools  |  vLLM/PyTorch SARIF 2.1.0) Tj ET
+0.640 0.860 0.770 rg
+BT /F1 7.3 Tf 1 0 0 1 34 718 Tm (Applicant: Nguyen Quang Huy \(Hanoi, Vietnam\)  |  duongynhi000005@gmail.com  |  @nhi2183  |  github.com/duongynhi000006-tech/nosanaproof-mcp) Tj ET
+0.945 0.986 0.969 rg
+34 646 130 44 re f
+0.710 0.890 0.810 RG
+0.7 w 34 646 130 44 re S
+0.039 0.165 0.118 rg
+BT /F2 10 Tf 1 0 0 1 42 673 Tm ($28,000 Full Track) Tj ET
+0.210 0.350 0.290 rg
+BT /F1 7 Tf 1 0 0 1 42 657 Tm (12w \(M1 $10k + M2 $9k + M3 $9k\)) Tj ET
+0.945 0.986 0.969 rg
+172 646 130 44 re f
+0.710 0.890 0.810 RG
+0.7 w 172 646 130 44 re S
+0.039 0.165 0.118 rg
+BT /F2 10 Tf 1 0 0 1 180 673 Tm ($9,500 Pilot Opt) Tj ET
+0.210 0.350 0.290 rg
+BT /F1 7 Tf 1 0 0 1 180 657 Tm (4w Fast-Track + GPU Benchmark Kit) Tj ET
+0.945 0.986 0.969 rg
+310 646 130 44 re f
+0.710 0.890 0.810 RG
+0.7 w 310 646 130 44 re S
+0.039 0.165 0.118 rg
+BT /F2 10 Tf 1 0 0 1 318 673 Tm (34 Rules / 5 Tools) Tj ET
+0.210 0.350 0.290 rg
+BT /F1 7 Tf 1 0 0 1 318 657 Tm (6 Job + 6 Sol + 6 NNP + 16 SARIF) Tj ET
+0.945 0.986 0.969 rg
+448 646 130 44 re f
+0.710 0.890 0.810 RG
+0.7 w 448 646 130 44 re S
+0.039 0.165 0.118 rg
+BT /F2 10 Tf 1 0 0 1 456 673 Tm (6 Solana Pins | MIT) Tj ET
+0.210 0.350 0.290 rg
+BT /F1 7 Tf 1 0 0 1 456 657 Tm (Zero-Dep ESM | 18/18 Synth Fixtures) Tj ET
+0.035 0.510 0.330 rg
+BT /F2 10.2 Tf 1 0 0 1 34 626 Tm (1. DECENTRALIZED GPU SECURITY GAP & WORKING v1.0.0 ARCHITECTURE) Tj ET
+0.063 0.827 0.490 RG
+0.9 w 34 622 m 578 622 l S
+0.095 0.165 0.135 rg
+BT /F1 7.6 Tf 1 0 0 1 34 609 Tm (AI builders deploying containers on Nosana GPUs face protocol- and ML-specific risks missed by generic scanners: unpinned :latest GPU images,) Tj ET
+BT /F1 7.6 Tf 1 0 0 1 34 597.6 Tm (privileged/docker.sock escapes, unauthenticated 0.0.0.0 vLLM servers, pickle/torch.load RCE, insolvent VaultAccount escrows, and voided) Tj ET
+BT /F1 7.6 Tf 1 0 0 1 34 586.2 Tm (reward accounts during NNP-0001 unstaking. NosanaProof-MCP v1.0.0 ships today \(0 runtime deps, pure Web-Standard ESM, MCP 2025-03-26\):) Tj ET
+BT /F1 7.6 Tf 1 0 0 1 34 574.8000000000001 Tm (- Pillar 1 \(NJOB-01..06\): Nosana Job Definition v0.1 \(container/run\), pinned tags/@sha256, GPU & timeout/replica caps, 1..65535 expose ports.) Tj ET
+BT /F1 7.6 Tf 1 0 0 1 34 563.4000000000001 Tm (- Pillar 2 \(NSOL-01..06\): Base58 32B pinning of all 6 official Mainnet IDs \(Jobs nosJhNR.., NOS nosXBV.., Nodes nosNeZ.., Staking nosScm..,) Tj ET
+BT /F1 7.6 Tf 1 0 0 1 34 552.0000000000001 Tm (  Pools nosPdZ.., Rewards nosRB8..\), 6-dec NOS 100M supply cap, exact BigInt VaultAccount escrow solvency, 19-instr lifecycle, audited nodes.) Tj ET
+BT /F1 7.6 Tf 1 0 0 1 34 540.6000000000001 Tm (- Pillar 3 \(NSTK-01..06\): NNP-0001 safe stake-unwinding \(14..365d, 1x..4x xNOS, blocks UNSTAKE w/ unclaimed > 0\), Pools & Merkle+HMAC.) Tj ET
+BT /F1 7.6 Tf 1 0 0 1 34 529.2000000000002 Tm (- Pillar 4 \(NSEC-01..16\): Comment-stripped static auditor for Nosana jobs, Dockerfiles, @nosana/sdk, and vLLM/PyTorch emitting SARIF 2.1.0.) Tj ET
+0.035 0.510 0.330 rg
+BT /F2 10.2 Tf 1 0 0 1 34 504 Tm (2. ALIGNMENT WITH ALL 5 VERBATIM NOSANA GRANTS COMMITTEE CRITERIA) Tj ET
+0.063 0.827 0.490 RG
+0.9 w 34 500 m 578 500 l S
+0.039 0.165 0.118 rg
+BT /F2 8 Tf 1 0 0 1 34 486 Tm (1. Strength of Technical Approach:) Tj ET
+0.160 0.250 0.210 rg
+BT /F1 7.2 Tf 1 0 0 1 34 475.8 Tm (Working v1.0.0 upfront: pure-JS Base58 32B Solana verifier, exact) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 34 466.3 Tm (BigInt Vault/xNOS/BPS math, payload-bound RFC 6962 Merkle) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 34 456.8 Tm (\(leaf_index bit-path parity\), and CWE-59 O_NOFOLLOW CLI.) Tj ET
+0.039 0.165 0.118 rg
+BT /F2 8 Tf 1 0 0 1 34 444.3 Tm (2. Ecosystem & Community Impact:) Tj ET
+0.160 0.250 0.210 rg
+BT /F1 7.2 Tf 1 0 0 1 34 434.1 Tm (Stateless MCP 2025-03-26 endpoint \(nosanaproof-mcp.pages.dev\)) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 34 424.6 Tm (plugs into Claude, Cursor, and GitHub SARIF CI at $0/mo so every) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 34 415.1 Tm (Nosana AI builder ships safe GPU containers.) Tj ET
+0.039 0.165 0.118 rg
+BT /F2 8 Tf 1 0 0 1 34 402.6 Tm (3. Clarity & Feasibility of Roadmap:) Tj ET
+0.160 0.250 0.210 rg
+BT /F1 7.2 Tf 1 0 0 1 34 392.40000000000003 Tm (Verifiable MIT milestones with deterministic test suites, reusable) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 34 382.90000000000003 Tm (GitHub Actions, and a $9,500 4-week Fast-Track Pilot option) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 34 373.40000000000003 Tm (alongside the $28,000 12-week full track.) Tj ET
+0.039 0.165 0.118 rg
+BT /F2 8 Tf 1 0 0 1 314 486 Tm (4. Team Capability \(Solo Open-Source\):) Tj ET
+0.160 0.250 0.210 rg
+BT /F1 7.2 Tf 1 0 0 1 314 475.8 Tm (Solo independent developer \(Nguyen Quang Huy\) delivering) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 314 466.3 Tm (zero-dependency, battle-tested ESM + SARIF verification) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 314 456.8 Tm (infrastructure verified in airgapped read-only sandboxes.) Tj ET
+0.039 0.165 0.118 rg
+BT /F2 8 Tf 1 0 0 1 314 444.3 Tm (5. Depth & Relevance of Nosana Compute Usage:) Tj ET
+0.160 0.250 0.210 rg
+BT /F1 7.2 Tf 1 0 0 1 314 434.1 Tm (M0 \(v1.0.0\) stays honestly off-chain \(18 synthetic fixtures\).) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 314 424.6 Tm (M1-M3 directly consume grant Nosana GPU credits to run an open) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 314 415.1 Tm (Nosana Deployment Benchmark & Pre-Flight Audit Corpus validating) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 314 405.6 Tm (live vLLM, Ollama, and ComfyUI container/run jobs end-to-end on) Tj ET
+BT /F1 7.2 Tf 1 0 0 1 314 396.1 Tm (Nosana GPUs.) Tj ET
+0.035 0.510 0.330 rg
+BT /F2 10.2 Tf 1 0 0 1 34 336 Tm (3. MILESTONE PLAN: $28,000 FULL TRACK \(12w\) OR $9,500 PILOT OPTION \(4w\)) Tj ET
+0.063 0.827 0.490 RG
+0.9 w 34 332 m 578 332 l S
+0.039 0.114 0.086 rg
+34 310 544 17 re f
+1.000 1.000 1.000 rg
+BT /F2 7.8 Tf 1 0 0 1 40 316 Tm (Milestone) Tj ET
+BT /F2 7.8 Tf 1 0 0 1 92 316 Tm (Window) Tj ET
+BT /F2 7.8 Tf 1 0 0 1 142 316 Tm (Budget) Tj ET
+BT /F2 7.8 Tf 1 0 0 1 190 316 Tm (Concrete MIT Deliverables & Live Nosana GPU Compute Verification Criteria) Tj ET
+0.915 0.985 0.955 rg
+34 290 544 20 re f
+0.760 0.890 0.830 RG
+0.5 w 34 290 544 20 re S
+0.039 0.165 0.118 rg
+BT /F2 7.5 Tf 1 0 0 1 40 297 Tm (Pilot Opt) Tj ET
+0.160 0.250 0.210 rg
+BT /F1 7.5 Tf 1 0 0 1 92 297 Tm (Weeks 1-4) Tj ET
+0.035 0.510 0.330 rg
+BT /F2 7.5 Tf 1 0 0 1 142 297 Tm ($9,500) Tj ET
+0.100 0.175 0.145 rg
+BT /F1 7.1 Tf 1 0 0 1 190 297 Tm (Fast-Track Pilot: Nosana SARIF GitHub Action + vLLM/Ollama container/run pre-flight benchmark kit) Tj ET
+0.960 0.990 0.978 rg
+34 270 544 20 re f
+0.760 0.890 0.830 RG
+0.5 w 34 270 544 20 re S
+0.039 0.165 0.118 rg
+BT /F2 7.5 Tf 1 0 0 1 40 277 Tm (M1 \(v1.1\)) Tj ET
+0.160 0.250 0.210 rg
+BT /F1 7.5 Tf 1 0 0 1 92 277 Tm (Weeks 1-4) Tj ET
+0.035 0.510 0.330 rg
+BT /F2 7.5 Tf 1 0 0 1 142 277 Tm ($10,000) Tj ET
+0.100 0.175 0.145 rg
+BT /F1 7.1 Tf 1 0 0 1 190 277 Tm (Nosana CLI/SDK pre-flight plugin + SARIF CI Action + live vLLM & Ollama GPU benchmark runs) Tj ET
+1.000 1.000 1.000 rg
+34 250 544 20 re f
+0.760 0.890 0.830 RG
+0.5 w 34 250 544 20 re S
+0.039 0.165 0.118 rg
+BT /F2 7.5 Tf 1 0 0 1 40 257 Tm (M2 \(v1.2\)) Tj ET
+0.160 0.250 0.210 rg
+BT /F1 7.5 Tf 1 0 0 1 92 257 Tm (Weeks 5-8) Tj ET
+0.035 0.510 0.330 rg
+BT /F2 7.5 Tf 1 0 0 1 142 257 Tm ($9,000) Tj ET
+0.100 0.175 0.145 rg
+BT /F1 7.1 Tf 1 0 0 1 190 257 Tm (ComfyUI & multi-op GPU workload corpus on Nosana markets + NNP-0001 safe-unwind SDK guard) Tj ET
+0.960 0.990 0.978 rg
+34 230 544 20 re f
+0.760 0.890 0.830 RG
+0.5 w 34 230 544 20 re S
+0.039 0.165 0.118 rg
+BT /F2 7.5 Tf 1 0 0 1 40 237 Tm (M3 \(v1.3\)) Tj ET
+0.160 0.250 0.210 rg
+BT /F1 7.5 Tf 1 0 0 1 92 237 Tm (Weeks 9-12) Tj ET
+0.035 0.510 0.330 rg
+BT /F2 7.5 Tf 1 0 0 1 142 237 Tm ($9,000) Tj ET
+0.100 0.175 0.145 rg
+BT /F1 7.1 Tf 1 0 0 1 190 237 Tm (Public Nosana Pre-Flight Audit Corpus \(50+ real GPU templates\), IDE MCP blueprints & MIT handover) Tj ET
+0.035 0.510 0.330 rg
+BT /F2 10.2 Tf 1 0 0 1 34 206 Tm (4. REPRODUCIBLE VERIFICATION & HONEST SCOPE) Tj ET
+0.063 0.827 0.490 RG
+0.9 w 34 202 m 578 202 l S
+0.945 0.986 0.969 rg
+34 148 544 48 re f
+0.710 0.890 0.810 RG
+0.6 w 34 148 544 48 re S
+0.080 0.165 0.130 rg
+BT /F1 7.8 Tf 1 0 0 1 42 183 Tm (Offline Audit \(Node >= 20, 0 deps\):  npm test \(18/18 PASS\)  |  npm run verify  |  npm run self-test \(18/18 fixtures\)  |  npm run pdf:check) Tj ET
+BT /F1 7.8 Tf 1 0 0 1 42 170 Tm (Hosted Stateless Endpoints:  GET https://nosanaproof-mcp.pages.dev/health  |  POST https://nosanaproof-mcp.pages.dev/mcp \(MCP 2025-03-26\)) Tj ET
+BT /F1 7.8 Tf 1 0 0 1 42 157 Tm (Honest Scope: M0 v1.0.0 is an off-chain deterministic verifier \(18 synthetic fixtures, zero key custody\); M1-M3 execute live Nosana GPU runs.) Tj ET
+0.035 0.510 0.330 rg
+BT /F2 10.2 Tf 1 0 0 1 34 128 Tm (5. BUDGET ALLOCATION, COMPUTE CREDITS & DISCLOSURES) Tj ET
+0.063 0.827 0.490 RG
+0.9 w 34 124 m 578 124 l S
+0.095 0.165 0.135 rg
+BT /F1 7.6 Tf 1 0 0 1 34 110 Tm (- Budget Split \(USDC / NOS + Nosana GPU Credits\): Engineering 78% \($21,840\) | GPU Benchmark & QA 14% \($3,920\) | Docs & Hosting 8% \($2,240\).) Tj ET
+BT /F1 7.6 Tf 1 0 0 1 34 98.8 Tm (- Non-Dilutive MIT Open Source: NosanaProof-MCP has received $0 USD in prior grant funding, has zero duplicate applications elsewhere,) Tj ET
+BT /F1 7.6 Tf 1 0 0 1 34 87.6 Tm (  offers 0% equity, and releases 100% of code, schemas, benchmark templates, and SARIF rules under the permissive MIT License.) Tj ET
+BT /F1 7.6 Tf 1 0 0 1 34 76.39999999999999 Tm (- Applicant: Nguyen Quang Huy \(Hanoi, Vietnam, duongynhi000005@gmail.com, Telegram @nhi2183, GitHub duongynhi000006-tech\).) Tj ET
+0.710 0.890 0.810 RG
+0.6 w 34 52 m 578 52 l S
+0.280 0.420 0.360 rg
+BT /F1 7.3 Tf 1 0 0 1 34 38 Tm (Submitted to: Nosana Grants Program \(https://grants.nosana.com/\)  |  Application Form: https://forms.gle/1CzV4UdkiFov1Bhp8) Tj ET
+BT /F1 7.3 Tf 1 0 0 1 34 27 Tm (NosanaProof-MCP v1.0.0  |  Nguyen Quang Huy  |  https://github.com/duongynhi000006-tech/nosanaproof-mcp  |  Page 1 of 1) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Title (NosanaProof-MCP v1.0.0 - Nosana Grants Program Proposal) /Author (Nguyen Quang Huy) /Creator (NosanaProof-MCP Deterministic PDF Builder) /Producer (NosanaProof-MCP v1.0.0) /CreationDate (D:20270101000000Z) >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000327 00000 n 
+0000000402 00000 n 
+0000010877 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R /Info 7 0 R >>
+startxref
+11112
+%%EOF

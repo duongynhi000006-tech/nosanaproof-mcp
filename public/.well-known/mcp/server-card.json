@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "name": "nosanaproof-mcp",
+  "title": "NosanaProof-MCP -- Deterministic Nosana GPU Compute, Solana Program & NNP-0001 Security Server",
+  "version": "1.0.0",
+  "protocol_version": "2025-03-26",
+  "transport": {
+    "type": "streamable-http-stateless",
+    "endpoint": "https://nosanaproof-mcp.pages.dev/mcp",
+    "health": "https://nosanaproof-mcp.pages.dev/health"
+  },
+  "repository": "https://github.com/duongynhi000006-tech/nosanaproof-mcp",
+  "license": "MIT",
+  "total_rules": 34,
+  "tools": [
+    "nosanaproof_verify_job_definition",
+    "nosanaproof_verify_solana_program_and_market",
+    "nosanaproof_verify_staking_and_rewards",
+    "nosanaproof_audit_nosana_workload",
+    "nosanaproof_suite_summary"
+  ]
+}

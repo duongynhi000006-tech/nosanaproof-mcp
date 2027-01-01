@@ -1,0 +1,27 @@
+{
+  "name": "nosanaproof-mcp",
+  "version": "1.0.0",
+  "description": "Deterministic offline verifier, GPU container/job-definition & inference security auditor (OASIS SARIF 2.1.0), and stateless MCP (2025-03-26) server for Nosana Decentralized GPU Compute, Solana Programs, and NNP-0001 Staking/Rewards.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Nguyen Quang Huy <duongynhi000005@gmail.com>",
+  "homepage": "https://nosanaproof-mcp.pages.dev",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/duongynhi000006-tech/nosanaproof-mcp.git"
+  },
+  "bin": {
+    "nosanaproof-cli": "./bin/nosanaproof-cli.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test tests/test_nosanaproof_all.mjs",
+    "verify": "node scripts/verify_nosanaproof_integrity.mjs",
+    "self-test": "node bin/nosanaproof-cli.mjs --self-test",
+    "catalog": "node bin/nosanaproof-cli.mjs --catalog",
+    "pdf:build": "node scripts/build_proposal_pdf.mjs",
+    "pdf:check": "node scripts/build_proposal_pdf.mjs --check"
+  }
+}

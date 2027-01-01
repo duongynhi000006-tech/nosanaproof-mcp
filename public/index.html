@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NosanaProof-MCP v1.0.0 -- Nosana GPU Compute, Solana Program &amp; NNP-0001 Verifier</title>
+  <style>
+    :root { --bg: #080d0b; --card: #101915; --border: #1f332a; --accent: #10e88a; --accent2: #5eead4; --text: #ecfdf5; --muted: #98b5a7; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 36px 22px 56px; }
+    header { background: linear-gradient(135deg, #0d1a14 0%, #102a1f 100%); border: 1px solid var(--border); border-radius: 14px; padding: 28px; margin-bottom: 24px; }
+    .eyebrow { color: var(--accent); font-size: 12px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px; }
+    h1 { margin: 0 0 10px; font-size: 28px; }
+    .sub { color: var(--muted); margin: 0 0 18px; font-size: 15px; }
+    .pills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .pill { background: rgba(16, 232, 138, 0.12); border: 1px solid rgba(16, 232, 138, 0.40); color: #a7f3d0; padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 600; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-bottom: 24px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+    .card h2 { margin: 0 0 8px; font-size: 15px; color: var(--accent); }
+    .card p { margin: 0; font-size: 13.5px; color: var(--muted); }
+    section { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 22px; margin-bottom: 18px; }
+    section h3 { margin: 0 0 12px; font-size: 17px; color: #fff; }
+    code { background: #0a120f; border: 1px solid var(--border); border-radius: 5px; padding: 2px 6px; font-size: 12.5px; color: #6ee7b7; }
+    ul { margin: 0; padding-left: 20px; color: var(--muted); font-size: 14px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    footer { margin-top: 26px; font-size: 12.5px; color: var(--muted); text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow">Nosana Grants Program -- Developer Tooling &amp; AI Infrastructure -- MIT Open Source</div>
+      <h1>NosanaProof-MCP v1.0.0</h1>
+      <p class="sub">Deterministic offline verifier, GPU container/job-definition &amp; inference security auditor (OASIS SARIF 2.1.0), and stateless MCP (2025-03-26) server for Nosana Decentralized GPU Compute, Solana Programs, and NNP-0001 Staking/Rewards.</p>
+      <div class="pills">
+        <span class="pill">34 Protocol Rules (6+6+6+16)</span>
+        <span class="pill">6 Official Solana Program Pins</span>
+        <span class="pill">5 Stateless MCP Tools</span>
+        <span class="pill">Zero Runtime Dependencies</span>
+        <span class="pill">$0/mo Serverless Edge</span>
+      </div>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h2>NJOB-01..06</h2>
+        <p>Nosana Job Definition <code>v0.1</code> (<code>container/run</code>), pinned non-<code>:latest</code> / <code>@sha256</code> images, explicit GPU &amp; timeout/replica budgets, strict ports (1..65535) &amp; 4-octet bind IP, sandbox isolation, and zero plaintext env secrets.</p>
+      </div>
+      <div class="card">
+        <h2>NSOL-01..06</h2>
+        <p>First-principles 32-byte Base58 pinning of all 6 official Nosana Solana Mainnet programs (Jobs, NOS 6-dec Token, Nodes, Staking, Pools, Rewards), VaultAccount escrow solvency, 19-instruction lifecycle, and audited nodes.</p>
+      </div>
+      <div class="card">
+        <h2>NSTK-01..06</h2>
+        <p>NNP-0001 transition &amp; safe stake-unwinding (14..365d, 1x..4x exact BigInt xNOS), blocking <code>UNSTAKE</code> while unclaimed rewards exist, reflection sync, Pools conservation, and payload-bound Merkle+HMAC receipts.</p>
+      </div>
+      <div class="card">
+        <h2>NSEC-01..16</h2>
+        <p>Comment-/string-stripped, per-function static auditor for Nosana jobs, Dockerfiles, <code>@nosana/sdk</code> scripts, and vLLM/Ollama/PyTorch inference workloads emitting OASIS SARIF 2.1.0.</p>
+      </div>
+    </div>
+
+    <section>
+      <h3>Stateless HTTP Endpoints &amp; Proposal Artifacts</h3>
+      <ul>
+        <li>Health &amp; Catalog Digest: <a href="/health"><code>GET /health</code></a></li>
+        <li>MCP Server Card: <a href="/.well-known/mcp/server-card.json"><code>GET /.well-known/mcp/server-card.json</code></a></li>
+        <li>MCP JSON-RPC 2.0 Streamable HTTP (2025-03-26): <code>POST /mcp</code> (64 KiB body cap, stateless, zero key custody)</li>
+        <li>1-Page Grant Proposal PDF: <a href="/NosanaProof_MCP_Nosana_28k_Proposal.pdf"><code>NosanaProof_MCP_Nosana_28k_Proposal.pdf</code></a></li>
+      </ul>
+    </section>
+
+    <section>
+      <h3>Honest Scope &amp; Compute Usage Plan</h3>
+      <ul>
+        <li>M0 (v1.0.0) operates deterministically off-chain with zero key custody, zero signing, and 18 built-in <code>synthetic_calibration_fixture: true</code> vectors.</li>
+        <li>M1-M3 grant GPU credits directly power an open Nosana Deployment Benchmark &amp; Pre-Flight Audit Corpus validating live <code>vLLM</code>, <code>Ollama</code>, and <code>ComfyUI</code> <code>container/run</code> workloads on Nosana GPUs.</li>
+      </ul>
+    </section>
+
+    <footer>
+      NosanaProof-MCP v1.0.0 &middot; MIT License &middot; Author: Nguyen Quang Huy (Hanoi, Vietnam) &middot; Strict CSP (zero inline or remote JavaScript)
+    </footer>
+  </div>
+</body>
+</html>

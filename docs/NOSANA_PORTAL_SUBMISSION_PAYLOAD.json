@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "grant_program": "Nosana Grants Program",
+  "program_url": "https://grants.nosana.com/",
+  "application_form_url": "https://forms.gle/1CzV4UdkiFov1Bhp8",
+  "application_form_canonical_url": "https://docs.google.com/forms/d/e/1FAIpQLSfl6B_E8OEdGSfHz6ga5eylQrTy1pipTPtU1MRaA-D90V_Swg/viewform",
+  "project_name": "NosanaProof-MCP v1.0.0",
+  "category": "Developer Tooling / AI Infrastructure",
+  "repository_url": "https://github.com/duongynhi000006-tech/nosanaproof-mcp",
+  "live_demo_url": "https://nosanaproof-mcp.pages.dev",
+  "proposal_pdf_url": "https://nosanaproof-mcp.pages.dev/NosanaProof_MCP_Nosana_28k_Proposal.pdf",
+  "license": "MIT",
+  "applicant": {
+    "name": "Nguyen Quang Huy",
+    "role": "Independent Open-Source Developer & Security Engineer",
+    "location": "Hanoi, Vietnam",
+    "email": "duongynhi000005@gmail.com",
+    "telegram": "@nhi2183",
+    "github": "https://github.com/duongynhi000006-tech",
+    "team_size": 1,
+    "prior_grant_funding_usd": 0,
+    "equity_offered_percent": 0
+  },
+  "funding_request": {
+    "full_track_usd": 28000,
+    "full_track_weeks": 12,
+    "pilot_option_usd": 9500,
+    "pilot_option_weeks": 4,
+    "payout_mix": "USDC / NOS + Nosana GPU Compute Credits",
+    "budget_breakdown": "Engineering 78% ($21,840) | Nosana GPU Benchmark Corpus & Security QA 14% ($3,920) | Hosting & Developer Docs 8% ($2,240)"
+  },
+  "application_responses": {
+    "project_overview": "NosanaProof-MCP v1.0.0 is a working, MIT-licensed, zero-dependency deterministic verifier, GPU workload/inference security auditor (OASIS SARIF 2.1.0), and stateless Model Context Protocol (MCP 2025-03-26) server purpose-built for Nosana Decentralized GPU Compute, Solana Programs, and NNP-0001 Staking/Rewards. Shipped upfront at https://github.com/duongynhi000006-tech/nosanaproof-mcp and hosted live at https://nosanaproof-mcp.pages.dev ($0/mo edge), it enforces 34 protocol-native rules across 4 pillars: (1) NJOB-01..06: Nosana Job Definition v0.1 (container/run), pinned non-:latest / @sha256 images, explicit GPU & timeout/replica caps, strict expose ports (1..65535) & 4-octet bind IP, sandbox isolation, and zero plaintext env secrets; (2) NSOL-01..06: first-principles 32-byte Base58 pinning of all 6 official Nosana Mainnet Solana programs (Jobs nosJhNRqr2bc9g1nfGDcXXTXvYUmxD4cVwy2pMWhrYM, NOS Token nosXBVoaCTtYdLvKY6Csb4AC8JCdQKKAaWYtx2ZMoo7, Nodes nosNeZR64wiEhQc5j251bsP4WqDabT6hmz4PHyoHLGD, Staking nosScmHY2uR24Zh751PmGj9ww9QRNHewh9H59AfrTJE, Pools nosPdZrfDzND1LAR28FLMDEATUPK53K8xbRBXAirevD, Rewards nosRB8DUV67oLNrL45bo2pFLrmsWPiewe2Lk2DRNYCp), 6-decimal NOS 100M supply cap, exact BigInt VaultAccount escrow solvency, 19-instruction lifecycle, and audited nodes; (3) NSTK-01..06: NNP-0001 safe stake-unwinding (14..365d, 1x..4x exact BigInt xNOS, blocking UNSTAKE when unclaimed_rewards_atomic > 0 so reward accounts are never voided), post-UPSTAKE/EXTEND reflection sync, Pools conservation, and payload-bound RFC 6962 Merkle+HMAC receipts; (4) NSEC-01..16: comment-stripped static auditor for Nosana jobs, Dockerfiles, @nosana/sdk scripts, and vLLM/Ollama/PyTorch inference workloads.",
+    "how_project_uses_nosana_compute": "M0 (v1.0.0) ships honestly as a deterministic off-chain verifier and MCP gate (18/18 synthetic_calibration_fixture: true vectors, zero key custody). In M1-M3, grant Nosana GPU credits directly fund an open Nosana Deployment Benchmark & Pre-Flight Audit Corpus: every verified vLLM, Ollama, and ComfyUI container/run Job Definition v0.1 is pre-flight audited by NosanaProof-MCP and executed live across Nosana GPU markets to measure startup latency, VRAM stability, token throughput bounds, and SARIF security compliance, releasing 50+ hardened MIT GPU deployment templates back to the Nosana community.",
+    "milestones_and_roadmap": "Option A -- Full 12-Week Track ($28,000 USD in USDC/NOS + GPU credits): Milestone 1 (Weeks 1-4, $10,000): @nosana/sdk & CLI pre-flight plugin, reusable SARIF 2.1.0 GitHub Action, and live vLLM/Ollama GPU benchmark runs on Nosana markets. Milestone 2 (Weeks 5-8, $9,000): ComfyUI & multi-op GPU workload corpus on Nosana GPUs, NNP-0001 safe-unwind SDK guard, and VaultAccount escrow CLI. Milestone 3 (Weeks 9-12, $9,000): Public Nosana Pre-Flight Audit Corpus (50+ real verified GPU templates), Claude/Cursor MCP blueprints, and full MIT handover. Option B -- Fast-Track 4-Week Pilot ($9,500 USD): Standalone Nosana SARIF GitHub Action + vLLM/Ollama container/run pre-flight benchmark kit (>= 20 verified templates).",
+    "team_details": "Nguyen Quang Huy (Hanoi, Vietnam, solo independent open-source developer & security engineer, GitHub duongynhi000006-tech, Telegram @nhi2183, email duongynhi000005@gmail.com). Zero runtime dependencies, deterministic test coverage (18/18 unit & adversarial tests PASS), pre-import SHA-256 CLI hardening, and live stateless MCP edge demo already delivered upfront.",
+    "ecosystem_impact_and_metrics": "1. Public zero-cost stateless MCP 2025-03-26 endpoint (https://nosanaproof-mcp.pages.dev/mcp) for AI builders using Claude, Cursor, and CI pipelines. 2. Reusable MIT GitHub SARIF 2.1.0 Action catching container escapes, unpinned :latest images, unauthenticated 0.0.0.0 vLLM endpoints, torch.load pickle RCE, and unsafe NNP-0001 unstaking before deployment. 3. 50+ real Nosana GPU benchmark templates verified live on Nosana compute markets with reproducible latency & security baselines."
+  }
+}
